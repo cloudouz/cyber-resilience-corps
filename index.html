@@ -142,10 +142,10 @@
   <p class="sub">A five-tier, local-first AI system. Every tier runs locally — no cloud in the loop.</p>
   <table>
     <tr><th>Tier</th><th>Device</th><th>Role</th></tr>
-    <tr><td>Tier 1 — Brain</td><td>Desktop (dual-GPU)</td><td>Open local models with long-term memory.</td></tr>
-    <tr><td>Tier 2 — Hub</td><td>Mini-PC hub</td><td>Coordinator + TLS-encrypted MQTT broker with per-device access controls.</td></tr>
+    <tr><td>Tier 1 — Brain</td><td>Desktop (dual-GPU)</td><td>Designed to run open local models; long-term memory planned.</td></tr>
+    <tr><td>Tier 2 — Hub</td><td>Mini-PC hub</td><td>TLS-encrypted MQTT broker with per-device access controls; coordinator in testing.</td></tr>
     <tr><td>Tier 3 — Vision</td><td>Jetson Orin Nano</td><td>On-device vision triage at the edge.</td></tr>
-    <tr><td>Tier 4 — Senses</td><td>Raspberry Pi 5 &amp; Pi 4</td><td>Hailo vision, LiDAR, mmWave, software-defined radio.</td></tr>
+    <tr><td>Tier 4 — Senses</td><td>Raspberry Pi 5 &amp; Pi 4</td><td>Hailo vision, LiDAR, software-defined radio; mmWave planned.</td></tr>
     <tr><td>Tier 5 — Command</td><td>The builder (operator)</td><td>A human in command — the fifth member of the team.</td></tr>
   </table>
   <div class="banner">
@@ -162,7 +162,7 @@
     <figure class="shot"><img class="cut" src="pelican-lockscreen-cut.webp" alt="Closer view of the wired cyberdeck plate with the webcam light on and the lid display showing the lock screen — background removed"><figcaption><strong>The Plate — Wired and Working</strong>Ethernet landed on the switch, the A1M8 LiDAR seated centre-top, and the case webcam lit on the left edge. Nothing mocked up — this is the bench state, cables and all.</figcaption></figure>
     <figure class="shot"><img src="hannibal-ubuntu.jpg" alt="Hannibal desktop sign-in screen on Ubuntu, operator account TeamLead AI Operator"><figcaption><strong>Tier 1 — The Brain</strong>Hannibal, the desktop brain, on Ubuntu 26.04 — operator account "TeamLead AI Operator." This is the machine the local models run on.</figcaption></figure>
   </div>
-  <div class="grid2" style="margin-top:1rem">
+    <figure class="shot" style="max-width:380px;margin:1.2rem auto 0">     <video controls playsinline preload="none" poster="lidar-live-scan-poster.jpg" style="width:100%;height:auto;display:block;border:1px solid #0E4D24;border-radius:12px">       <source src="lidar-live-scan.mp4" type="video/mp4">       Your browser cannot play this video — it shows the A1M8 LiDAR's first live scan on the cyberdeck, 16 Dec 2026.     </video>     <figcaption><strong>LiDAR — First Live Scan, 16 Dec 2026</strong>Filmed on the deck, not staged: the Slamtec A1M8 spinning on the plate while its scanner plots live returns of the room, sweep after sweep. This is the sensor's first real-hardware GUI run.</figcaption>   </figure> <div class="grid2" style="margin-top:1rem">
     <div class="photo-slot"><strong>Broker — Encrypted Round-Trip</strong>The hub's TLS-encrypted MQTT broker passing a live round-trip with per-device access controls.<span class="fname">photo slot: images/broker-pass.jpg</span></div>
     <div class="photo-slot"><strong>Vision — Live Detection</strong>Hailo-accelerated object detection running live on the Pi 5 node.<span class="fname">photo slot: images/hailo-detection.jpg</span></div>
   </div>
@@ -172,7 +172,7 @@
         <li><strong>TLS broker round-trip</strong> — passed 6 Dec 2026, certificates and per-device access controls enforced.</li>
         <li><strong>Secure local networking</strong> — device-to-device SSH and zero-loss ping across the team LAN, 10 Dec 2026.</li>
         <li><strong>Hailo live detection</strong> — real-time object detection on the Pi 5's Hailo-8 accelerator.</li>
-        <li><strong>LiDAR</strong> — Slamtec A1M8 verified streaming over direct UART on the Pi 5.</li>
+        <li><strong>LiDAR</strong> — Slamtec A1M8 streaming over direct UART on the Pi 5; first real-hardware GUI scan run filmed on the deck, 16 Dec 2026 (video above).</li>
         <li><strong>Software-defined radio</strong> — RTL-SDR receiving, GQRX running.</li>
       </ul>
     </div>
@@ -253,7 +253,7 @@
   <div class="status">
     <div class="card"><h4>Built &amp; proven</h4>
       <ul>
-        <li>Working five-tier prototype on consumer hardware, self-funded.</li>
+        <li>Five-tier prototype built on consumer hardware, self-funded; full integration planned.</li>
         <li>TLS-encrypted broker round-trip — live, December 2026.</li>
         <li>Hailo live object detection, LiDAR data, SDR reception, secure local networking.</li>
         <li>Pelican cyberdeck wired and powered — plate mounted, lid display live (14 Dec 2026).</li>
